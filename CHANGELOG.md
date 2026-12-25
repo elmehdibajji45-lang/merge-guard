@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.19.0](https://github.com/mikomiel/merge-guard/compare/v0.18.0...v0.19.0) (2026-12-25)
+
+
+### Features
+
+* **operations:** define how a merge executor reaches the gate ([#199](https://github.com/mikomiel/merge-guard/issues/199)) ([7611e84](https://github.com/mikomiel/merge-guard/commit/7611e8478e712acc19ea8400b7ee8055ea0a6276))
+
 ## [0.18.0](https://github.com/mikomiel/merge-guard/compare/v0.17.0...v0.18.0) (2026-12-25)
 
 
